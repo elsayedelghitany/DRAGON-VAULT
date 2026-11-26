@@ -29,11 +29,14 @@ DRAGON VAULT is an independent hardware password vault designed for secure, loca
 
 [DRAGON VAULT Support Center](https://dragon-vault-support.pages.dev/)
 
-- First Use
-- Advanced Use
+
+- Device Overview
+- Device Use
+  - First Use
+  - Advanced Use
 - Troubleshooting & Recovery
 - Downloads & Updates
-- User Documentation
+
 
 ### Contact & Support
 
