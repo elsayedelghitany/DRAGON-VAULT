@@ -1,2 +1,45 @@
-# DRAGON-VAULT
-DRAGON VAULT — A dedicated hardware password vault. OWN YOUR SECRETS.
+
+# DRAGON VAULT
+
+### OWN YOUR SECRETS.
+
+## Overview
+
+DRAGON VAULT is an independent hardware password vault designed for secure, local credential management.
+
+## Key Features
+
+- Hardware-based password management
+- Local credential storage
+- TOTP authentication
+- USB and Bluetooth connectivity
+- Trusted device management
+- Local Admin Console
+- Encrypted backup and restore
+- Firmware updates
+
+## Official Support & Resources
+
+### Support Center
+
+[DRAGON VAULT Support Center](https://dragon-vault-support.pages.dev/)
+
+- First Use
+- Advanced Use
+- Troubleshooting & Recovery
+- Downloads & Updates
+- User Documentation
+
+### Contact & Support
+
+- **Email:** [supportdragonvault@gmail.com](mailto:supportdragonvault@gmail.com)
+- **Telegram:** [@DragonVaultSupport](https://t.me/DragonVaultSupport)
+
+## Developer
+
+Designed and developed by Elsayed Elghitany.
+
+## Copyright
+
+Copyright © 2026 DRAGON VAULT.
+All rights reserved.
