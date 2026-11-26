@@ -1,7 +1,12 @@
 
-# DRAGON VAULT
+<p align="center">
+  <img src="./logo.png" alt="DRAGON VAULT Logo" width="200">
+</p>
 
-### OWN YOUR SECRETS.
+<h1 align="center">DRAGON VAULT</h1>
+
+<h3 align="center">OWN YOUR SECRETS.</h3>
+
 
 ## Overview
 
