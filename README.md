@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./logo.png" alt="DRAGON VAULT Logo" width="200">
+  <img src="./logo.png" alt="DRAGON VAULT Logo" width="150">
 </p>
 
 <h1 align="center">DRAGON VAULT</h1>
