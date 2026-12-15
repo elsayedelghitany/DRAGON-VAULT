@@ -1,60 +1,64 @@
-
 <p align="center">
-  <img src="./logo.png" alt="DRAGON VAULT Logo" width="150">
+  <img src="./logo.png" alt="DRAGON VAULT logo" width="150">
 </p>
 
 <h1 align="center">DRAGON VAULT</h1>
-
 <h3 align="center">OWN YOUR SECRETS.</h3>
 
+<p align="center"><strong>English</strong> · <a href="./README.ar.md">العربية</a></p>
 
-## Overview
+## Product overview
 
-DRAGON VAULT is an independent hardware password vault designed for secure, local credential management.
+DRAGON VAULT is a proprietary, dedicated hardware vault designed for local, offline-first management of passwords and time-based one-time passwords (TOTP). It brings credential management to a portable physical device rather than requiring a cloud account for its core functions.
 
-## Key Features
+Designed and developed by **Elsayed Elghitany**.
 
-- Hardware-based password management
-- Local credential storage
-- TOTP authentication
-- USB and Bluetooth connectivity
-- Trusted device management
-- Local Admin Console
-- Encrypted backup and restore
-- Firmware updates
+### Product capabilities
 
-## Official Support & Resources
+- Local password and credential management.
+- Time-based two-factor authentication (TOTP).
+- USB and Bluetooth connectivity.
+- Trusted-device management.
+- Local administration console.
+- Encrypted backup and restoration.
+- Device firmware updates through the companion DRAGON VAULT Firmware Tool.
 
-### Support Center
+Capabilities and availability may vary by device generation and software version. Connectivity and downloading updates are separate from offline credential management.
 
-[DRAGON VAULT Support Center](https://dragon-vault-support.pages.dev/)
+### Product family
 
+| Generation | Status |
+| --- | --- |
+| DRAGON VAULT V1 | Existing product generation, with documented firmware and update-tool versions. |
+| DRAGON VAULT V2 | Future product generation under development; no final release is announced here. |
 
-- Device Overview
-- Device Use
-  - First Use
-  - Advanced Use
-- Troubleshooting & Recovery
-- Downloads & Updates
+## Official product information
 
+| Resource | Description |
+| --- | --- |
+| [Product overview](./docs/PRODUCT.md) | Product purpose, capabilities and companion software. |
+| [Project history](./docs/HISTORY.md) | Dated development and documentation milestones. |
+| [Version records](./docs/RELEASES.md) | Documented V1 firmware and Firmware Tool history. |
+| [User guide](./docs/USER-GUIDE.md) | General first-use, everyday-use and maintenance guidance. |
+| [Support](./docs/SUPPORT.md) | Official contact channels and support resources. |
+| [Security and responsible reporting](./SECURITY.md) | Customer safety and private vulnerability reporting. |
+| [Publication policy](./docs/PUBLICATION-POLICY.md) | Scope of this product-information repository. |
 
-### Contact & Support
+## Website and support
 
-- **Email:** [supportdragonvault@gmail.com](mailto:supportdragonvault@gmail.com)
-- **Telegram:** [@DragonVaultSupport](https://t.me/DragonVaultSupport)
+- Product website: [vault.dragon-tech.cc](https://vault.dragon-tech.cc/)
+- Existing Support Center: [dragon-vault-support.pages.dev](https://dragon-vault-support.pages.dev/)
+- Support email: [supportdragonvault@gmail.com](mailto:supportdragonvault@gmail.com)
+- Support Telegram: [@DragonVaultSupport](https://t.me/DragonVaultSupport)
 
-## Developer
+Consult the official support resources for available downloads, compatible versions and model-specific instructions. This repository does not distribute firmware or tools directly.
 
-Designed and developed by Elsayed Elghitany.
+## Project identity and intellectual property
 
+The first commit in this repository is dated **26 November 2026**. Earlier project records and subsequent milestones are described in the [project history](./docs/HISTORY.md).
 
-## Copyright & Intellectual Property
+This is a product-information and documentation repository, not an open-source release of the product. Firmware, tool source code, hardware designs and confidential technical materials are maintained separately from the public documentation.
 
-Copyright © 2026 Elsayed Elghitany.
-All rights reserved.
+Copyright © 2026 Elsayed Elghitany. All rights reserved.
 
-DRAGON VAULT is a proprietary product.
-
-Unauthorized reproduction, modification, redistribution, or commercial exploitation of proprietary project materials is prohibited except as permitted by applicable law.
-
-See the [LICENSE](./LICENSE.md) file for full terms.
+DRAGON VAULT is a proprietary product. See [LICENSE.md](./LICENSE.md) for the applicable proprietary license and intellectual property terms.
